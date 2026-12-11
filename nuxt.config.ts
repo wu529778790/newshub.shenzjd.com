@@ -19,6 +19,20 @@ export default defineNuxtConfig({
   // 页面路由
   pages: true,
 
+  // 自建 Umami 统计（analytics.shenzjd.com）
+  app: {
+    head: {
+      script: [
+        {
+          src: "https://analytics.shenzjd.com/script.js",
+          defer: true,
+          "data-website-id": "fe2a9a26-8202-459b-abb0-8b32bc815580",
+          "data-domains": "newshub.shenzjd.com",
+        },
+      ],
+    },
+  },
+
   // TypeScript 配置
   typescript: {
     tsConfig: {
